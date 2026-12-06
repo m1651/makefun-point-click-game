@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lighthouse Keeper's Last Letter</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <button id="continue" type="button">Continue &#9656;</button>
+  </div>
+  <div id="inventory">
+    <span id="inv-label">Satchel</span>
+    <div id="slots"></div>
+    <span id="hint">Click the scene. Click Maren to talk.</span>
+  </div>
+  <div id="ending" class="hidden">
+    <h1>The Alder turns toward shore.</h1>
+    <p id="ending-text"></p>
+    <button id="again" type="button">Play again</button>
+  </div>
+</div>
+<script src="state.js"></script>
+<script src="scene.js"></script>
+<script src="dialogue.js"></script>
+<script src="inventory.js"></script>
+<script src="hotspots.js"></script>
+<script src="shots.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
